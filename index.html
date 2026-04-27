@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evaine</title>
+  <meta name="description" content="Evaine — a product of Sandbox AI, LLC." />
+  <meta name="theme-color" content="#0b0b0c" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Evaine" />
+  <meta property="og:description" content="A product of Sandbox AI, LLC." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://evaine.ai" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0c'/%3E%3Ctext x='50%25' y='54%25' font-family='ui-sans-serif,system-ui,-apple-system' font-size='34' font-weight='600' fill='white' text-anchor='middle' dominant-baseline='middle'%3EE%3C/text%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --bg: #fafaf7;
+      --ink: #0b0b0c;
+      --muted: #6b6b6b;
+      --rule: #e5e3dd;
+      --accent: #0b0b0c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0b0c;
+        --ink: #f3f1ec;
+        --muted: #9a988f;
+        --rule: #25242a;
+        --accent: #f3f1ec;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6rem 1.5rem 4rem;
+    }
+    .wrap {
+      max-width: 36rem;
+      width: 100%;
+    }
+    .mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 2.5rem;
+    }
+    .mark::before {
+      content: "";
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin: 0 0 1.25rem;
+      font-weight: 600;
+    }
+    p.lede {
+      font-size: 1.125rem;
+      line-height: 1.55;
+      color: var(--muted);
+      margin: 0 0 2rem;
+      max-width: 32rem;
+    }
+    .meta {
+      border-top: 1px solid var(--rule);
+      padding-top: 1.25rem;
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 0.5rem 1.5rem;
+      font-size: 0.95rem;
+    }
+    .meta dt {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.75rem;
+      align-self: center;
+    }
+    .meta dd { margin: 0; }
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+      transition: border-color 120ms ease;
+    }
+    a:hover { border-bottom-color: var(--ink); }
+
+    .pill {
+      display: inline-block;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.15rem 0.5rem;
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      color: var(--muted);
+      vertical-align: 1px;
+      margin-left: 0.25rem;
+    }
+
+    footer {
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="wrap">
+      <span class="mark">Evaine.AI &middot; Coming soon</span>
+      <h1>Building quietly.</h1>
+      <p class="lede">
+        Evaine.AI is in early development. We're a product of Sandbox AI, LLC,
+        a Washington-based studio building practical AI tools.
+      </p>
+
+      <dl class="meta">
+        <dt>Also from us</dt>
+        <dd>
+          <a href="https://rallyplaylive.com">RallyPlayLive.com</a>
+          &nbsp;<span class="pill">Available now</span>
+        </dd>
+
+        <dt>Contact</dt>
+        <dd><a href="mailto:hello@evaine.ai">hello@evaine.ai</a></dd>
+
+        <dt>Parent</dt>
+        <dd>Sandbox AI, LLC &middot; Washington, USA</dd>
+      </dl>
+    </div>
+  </main>
+
+  <footer>
+    &copy; <span id="y"></span> Sandbox AI, LLC. All rights reserved.
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
